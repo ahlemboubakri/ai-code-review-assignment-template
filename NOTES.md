@@ -1,0 +1,5 @@
+# Task 1 — Average Order Value
+## Known limitation / assumption:
+The function assumes that the 'status' field of each order is correctly spelled and formatted before being passed in. Currently, the function does not handle misspelled or incorrectly capitalized status values if they originate from external input. Input validation for 'status' should ideally be performed before calling this function to ensure correct filtering of non-cancelled orders.
+## Alternative Implementation Using mean
+A different approach I considered but did not implement is using Python’s mean function. This would simplify the code and make it clearer, because we wouldn’t need to manually calculate the total and the count of valid orders. However, it requires ensuring that the list of valid (non-cancelled) orders is not empty, otherwise calling mean would raise an exception.
